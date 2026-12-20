@@ -1,0 +1,44 @@
+flowchart TD
+    %% Определение стилей
+    classDef user fill:#e3f2fd,stroke:#1565c0,stroke-width:2px,color:#0d47a1
+    classDef custom fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px,color:#1b5e20
+    classDef platform fill:#fff3e0,stroke:#ef6c00,stroke-width:2px,color:#e65100
+    classDef external fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px,color:#4a148c
+
+    User["Посетитель / Абитуриент"]:::user
+
+    subgraph Product ["Проектируемый продукт (Конфигурация в Tilda)"]
+        PageMain["Главная страница интенсива<br/>(Обложка, описание, спикеры, тарифы)"]:::custom
+        PageProg["Страница / Блок программы<br/>(Расписание модулей по дням)"]:::custom
+        FormBlock["Форма заявки на участие<br/>(ФИО, Email, Телефон, Тариф)"]:::custom
+        EntityProgram["Сущность: Программа интенсива<br/>(Записи в «Потоках» / статические блоки)"]:::custom
+        EntityLead["Сущность: Заявка участника<br/>(Поля формы + статус обработки)"]:::custom
+    end
+
+    subgraph TildaCore ["Платформенные механизмы Tilda"]
+        Editor["Визуальный редактор<br/>(Стандартные блоки + Zero Block)"]:::platform
+        Flows["Модуль «Потоки» (Tilda Feeds)<br/>(Хранение и вывод расписания)"]:::platform
+        CRM["Встроенная Tilda CRM<br/>(Хранение лидов и статусов)"]:::platform
+        Hosting["Облачный хостинг, CDN и SSL<br/>(Публикация страниц)"]:::platform
+    end
+
+    subgraph External ["Внешние сервисы (Интеграции)"]
+        Telegram["Telegram-бот / Email<br/>(Уведомления менеджерам)"]:::external
+        Webhook["Webhook / Внешняя CRM<br/>(Передача данных заявки по HTTPS POST)"]:::external
+        Payment["Платёжный шлюз<br/>(ЮKassa / CloudPayments — опционально)"]:::external
+    end
+
+    %% Связи
+    User -->|1. Просмотр страниц| Hosting
+    Hosting --> PageMain
+    Hosting --> PageProg
+    PageProg <-->|Чтение модулей| EntityProgram
+    EntityProgram --- Flows
+
+    User -->|2. Заполнение и отправка данных| FormBlock
+    FormBlock -->|3. Создание записи| EntityLead
+    EntityLead --- CRM
+
+    CRM -->|4a. Мгновенное оповещение| Telegram
+    CRM -->|4b. Передача JSON/POST| Webhook
+    FormBlock -.->|Опционально: переход к оплате| Payment
