@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#455a64"/>
+    </marker>
+    <marker id="arrow-dashed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7b1fa2"/>
+    </marker>
+  </defs>
+
+  <!-- Фон -->
+  <rect width="960" height="720" fill="#fafafa"/>
+
+  <!-- Заголовок -->
+  <text x="480" y="32" text-anchor="middle" font-size="18" font-weight="bold" fill="#212121">Логическая схема: Сайт образовательного интенсива на платформе Tilda</text>
+
+  <!-- Пользователь -->
+  <rect x="380" y="55" width="200" height="45" rx="8" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+  <text x="480" y="82" text-anchor="middle" font-size="14" font-weight="bold" fill="#0d47a1">Посетитель / Абитуриент</text>
+
+  <!-- Группа 1: Проектируемый продукт -->
+  <rect x="30" y="140" width="900" height="210" rx="10" fill="#f1f8e9" stroke="#2e7d32" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="50" y="165" font-size="14" font-weight="bold" fill="#1b5e20">Проектируемый цифровой продукт (Настраиваемые экраны и сущности)</text>
+
+  <rect x="55" y="185" width="250" height="65" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5"/>
+  <text x="180" y="210" text-anchor="middle" font-size="13" font-weight="bold" fill="#1b5e20">Главная страница интенсива</text>
+  <text x="180" y="230" text-anchor="middle" font-size="11" fill="#2e7d32">Оффер, спикеры, тарифы, FAQ</text>
+
+  <rect x="355" y="185" width="250" height="65" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5"/>
+  <text x="480" y="210" text-anchor="middle" font-size="13" font-weight="bold" fill="#1b5e20">Экран / Страница программы</text>
+  <text x="480" y="230" text-anchor="middle" font-size="11" fill="#2e7d32">Расписание модулей и тем по дням</text>
+
+  <rect x="655" y="185" width="250" height="65" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5"/>
+  <text x="780" y="210" text-anchor="middle" font-size="13" font-weight="bold" fill="#1b5e20">Форма заявки на участие</text>
+  <text x="780" y="230" text-anchor="middle" font-size="11" fill="#2e7d32">ФИО, Email, Телефон, выбор тарифа</text>
+
+  <rect x="355" y="270" width="250" height="60" rx="6" fill="#dcedc8" stroke="#33691e" stroke-width="1.5"/>
+  <text x="480" y="295" text-anchor="middle" font-size="12" font-weight="bold" fill="#1b5e20">Сущность: «Модуль программы»</text>
+  <text x="480" y="313" text-anchor="middle" font-size="11" fill="#33691e">Название, дата, спикер, описание</text>
+
+  <rect x="655" y="270" width="250" height="60" rx="6" fill="#dcedc8" stroke="#33691e" stroke-width="1.5"/>
+  <text x="780" y="295" text-anchor="middle" font-size="12" font-weight="bold" fill="#1b5e20">Сущность: «Заявка участника»</text>
+  <text x="780" y="313" text-anchor="middle" font-size="11" fill="#33691e">Контакты, тариф, UTM, статус</text>
+
+  <!-- Группа 2: Платформенные механизмы Tilda -->
+  <rect x="30" y="385" width="900" height="145" rx="10" fill="#fff8e1" stroke="#ef6c00" stroke-width="2"/>
+  <text x="50" y="410" font-size="14" font-weight="bold" fill="#e65100">Встроенные механизмы платформы Tilda (SaaS)</text>
+
+  <rect x="55" y="430" width="250" height="75" rx="6" fill="#fff3e0" stroke="#ef6c00" stroke-width="1.5"/>
+  <text x="180" y="458" text-anchor="middle" font-size="13" font-weight="bold" fill="#e65100">Хостинг, CDN и редактор</text>
+  <text x="180" y="478" text-anchor="middle" font-size="11" fill="#ef6c00">Библиотека блоков, Zero Block, SSL</text>
+
+  <rect x="355" y="430" width="250" height="75" rx="6" fill="#fff3e0" stroke="#ef6c00" stroke-width="1.5"/>
+  <text x="480" y="458" text-anchor="middle" font-size="13" font-weight="bold" fill="#e65100">Модуль «Потоки» (Tilda Feeds)</text>
+  <text x="480" y="478" text-anchor="middle" font-size="11" fill="#ef6c00">Управление списком занятий и тем</text>
+
+  <rect x="655" y="430" width="250" height="75" rx="6" fill="#fff3e0" stroke="#ef6c00" stroke-width="1.5"/>
+  <text x="780" y="458" text-anchor="middle" font-size="13" font-weight="bold" fill="#e65100">Встроенная Tilda CRM</text>
+  <text x="780" y="478" text-anchor="middle" font-size="11" fill="#ef6c00">Приём форм, воронка, триггеры</text>
+
+  <!-- Группа 3: Внешние сервисы -->
+  <rect x="30" y="565" width="900" height="125" rx="10" fill="#f3e5f5" stroke="#7b1fa2" stroke-width="2"/>
+  <text x="50" y="590" font-size="14" font-weight="bold" fill="#4a148c">Внешние интеграции (передача данных)</text>
+
+  <rect x="55" y="610" width="250" height="60" rx="6" fill="#ede7f6" stroke="#7b1fa2" stroke-width="1.5"/>
+  <text x="180" y="635" text-anchor="middle" font-size="13" font-weight="bold" fill="#4a148c">Telegram / Email-сервис</text>
+  <text x="180" y="653" text-anchor="middle" font-size="11" fill="#6a1b9a">Мгновенные уведомления куратору</text>
+
+  <rect x="355" y="610" width="250" height="60" rx="6" fill="#ede7f6" stroke="#7b1fa2" stroke-width="1.5"/>
+  <text x="480" y="635" text-anchor="middle" font-size="13" font-weight="bold" fill="#4a148c">Webhook / Внешняя CRM</text>
+  <text x="480" y="653" text-anchor="middle" font-size="11" fill="#6a1b9a">Передача лида по HTTPS POST</text>
+
+  <rect x="655" y="610" width="250" height="60" rx="6" fill="#ede7f6" stroke="#7b1fa2" stroke-width="1.5"/>
+  <text x="780" y="635" text-anchor="middle" font-size="13" font-weight="bold" fill="#4a148c">Платёжный шлюз (опционально)</text>
+  <text x="780" y="653" text-anchor="middle" font-size="11" fill="#6a1b9a">ЮKassa / CloudPayments (эквайринг)</text>
+
+  <!-- Стрелки -->
+  <!-- Пользователь -> Экраны -->
+  <path d="M 380 85 L 180 182" stroke="#455a64" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+  <text x="235" y="125" font-size="11" fill="#37474f">1. Просмотр</text>
+
+  <path d="M 480 100 L 480 182" stroke="#455a64" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+  <text x="488" y="125" font-size="11" fill="#37474f">2. Изучение программы</text>
+
+  <path d="M 580 85 L 780 182" stroke="#455a64" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+  <text x="710" y="125" font-size="11" fill="#37474f">3. Отправка заявки</text>
+
+  <!-- Внутри продукта и к платформе -->
+  <path d="M 480 250 L 480 268" stroke="#455a64" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 480 330 L 480 427" stroke="#455a64" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+
+  <path d="M 780 250 L 780 268" stroke="#455a64" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 780 330 L 780 427" stroke="#455a64" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="788" y="370" font-size="11" fill="#37474f">4. Сохранение</text>
+
+  <!-- Tilda CRM -> Внешние сервисы -->
+  <path d="M 700 505 L 220 607" stroke="#7b1fa2" stroke-width="1.5" fill="none" marker-end="url(#arrow-dashed)"/>
+  <path d="M 740 505 L 510 607" stroke="#7b1fa2" stroke-width="1.5" fill="none" marker-end="url(#arrow-dashed)"/>
+  <path d="M 780 505 L 780 607" stroke="#7b1fa2" stroke-width="1.5" stroke-dasharray="4,4" fill="none" marker-end="url(#arrow-dashed)"/>
+  <text x="790" y="552" font-size="11" fill="#4a148c">5. Триггер интеграции</text>
+</svg>
